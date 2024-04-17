@@ -45,16 +45,32 @@ export const scheduleMarkdown = `
   **Saturday, April 20th, 2024**
 
   - during the day - beach if you are in town
-  - 6-8pm - rehearsal party (by invite only at Tommy Bahama Restaurant)
+  - 11:30am - wedding rehearsal at Pelican Club for family/wedding party
+  - 6-8pm - rehearsal party (by invite only)
   - 8:30pm - welcome drinks (Square Grouper, 21+)
 
   **Sunday, April 21st, 2024**
 
   - during the day - beach/relax
+  - 5:15pm - arrive at Pelican Club (see transportation details below)
   - 5:30pm - wedding ceremony
   - 6-7pm - cocktail hour
-  - 7-10pm - dinner/dancing
-  - 10pm-12am - after party
+  - 7-11pm - dinner/dancing
+  - 11pm-12:45am - after party at Topside (RSVP to attend)
+
+  **Transportation from Hotels to Pelican Club**
+
+  - 4:45pm - pickup from La Quinta
+  - 5:00pm - pickup from Jupiter Beach Resort
+
+  **Transportation from Pelican Club to Hotels**
+
+  - 11:00pm - pickup in front of Pelican Club
+
+  **Transportation from Topside (after party) to Hotels**
+
+  - 1:00am - pickup in front of Topside
+  
 `;
 
 export const registryMarkdown = `

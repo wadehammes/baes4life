@@ -50,7 +50,7 @@ export const details: Detail[] = [
   {
     id: "detail-schedule",
     label: "What is the schedule of events for the wedding?",
-    parentItem: "<span>Schedule of events</span>",
+    parentItem: "<span>Schedule of events / transportation</span>",
     markdown: scheduleMarkdown,
   },
   {
