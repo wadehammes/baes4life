@@ -22,22 +22,16 @@ export default function HomePage() {
   return (
     <main className={classNames(styles.shell, snPro.variable, snPro.className)}>
       <header className={styles.header}>
-        <nav className={styles.nav} aria-label="Site">
-          <Link className={styles.logo} href="/" aria-label="Jen and Wade home">
-            <Image
-              className={styles.logoMark}
-              src="/icons/monstera-light.svg"
-              alt=""
-              width={48}
-              height={48}
-              priority
-            />
-          </Link>
-          <span className={styles.navSep} aria-hidden />
-          <Link className={styles.navLink} href="/wedding">
-            wedding
-          </Link>
-        </nav>
+        <Link className={styles.logo} href="/" aria-label="Jen and Wade home">
+          <Image
+            className={styles.logoMark}
+            src="/icons/monstera-light.svg"
+            alt=""
+            width={96}
+            height={96}
+            priority
+          />
+        </Link>
       </header>
 
       <div className={styles.center}>
@@ -45,6 +39,22 @@ export default function HomePage() {
         <a className={styles.email} href="mailto:us@jenandwade.com">
           us@jenandwade.com
         </a>
+        <p className={styles.siteLinks}>
+          <Link className={styles.siteLink} href="/wedding">
+            wedding details
+          </Link>
+          <span className={styles.siteSep} aria-hidden>
+            ·
+          </span>
+          <a
+            className={styles.siteLink}
+            href="https://photos.app.goo.gl/DZc26XG6jqaJV5Kr7"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            wedding photos
+          </a>
+        </p>
       </div>
 
       <HomeFooter initialDuration={marriedDuration} />
