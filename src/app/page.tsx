@@ -1,8 +1,7 @@
 import classNames from "classnames";
 import type { Metadata } from "next";
-import Image from "next/image";
 import Link from "next/link";
-import { snPro } from "src/app/fonts";
+import { mrsSaintDelafield, snPro } from "src/app/fonts";
 import { HomeFooter } from "src/app/HomeFooter.client";
 import { getMarriedDuration } from "src/lib/weddingDate";
 import styles from "./page.module.css";
@@ -21,41 +20,37 @@ export default function HomePage() {
 
   return (
     <main className={classNames(styles.shell, snPro.variable, snPro.className)}>
-      <header className={styles.header}>
-        <Link className={styles.logo} href="/" aria-label="Jen and Wade home">
-          <Image
-            className={styles.logoMark}
-            src="/icons/monstera-light.svg"
-            alt=""
-            width={96}
-            height={96}
-            priority
-          />
-        </Link>
-      </header>
-
-      <div className={styles.center}>
-        <h1 className={styles.names}>Jen &amp; Wade</h1>
-        <a className={styles.email} href="mailto:us@jenandwade.com">
-          us@jenandwade.com
-        </a>
-        <p className={styles.siteLinks}>
-          <Link className={styles.siteLink} href="/wedding">
-            wedding details
-          </Link>
-          <span className={styles.siteSep} aria-hidden>
-            ·
+      <article className={styles.intro} aria-labelledby="home-names">
+        <h1 className={styles.names} id="home-names">
+          <span className={styles.namePart}>Jen</span>
+          <span className={classNames(styles.amp, mrsSaintDelafield.className)}>
+            &amp;
           </span>
-          <a
-            className={styles.siteLink}
-            href="https://photos.app.goo.gl/DZc26XG6jqaJV5Kr7"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            wedding photos
-          </a>
-        </p>
-      </div>
+          <span className={styles.namePart}>Wade</span>
+        </h1>
+        <ul className={styles.list}>
+          <li>
+            <Link className={styles.listLink} href="mailto:us@jenandwade.com">
+              us@jenandwade.com
+            </Link>
+          </li>
+          <li>
+            <Link className={styles.listLink} href="/wedding">
+              Wedding site
+            </Link>
+          </li>
+          <li>
+            <Link
+              className={styles.listLink}
+              href="https://photos.app.goo.gl/DZc26XG6jqaJV5Kr7"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Wedding photos
+            </Link>
+          </li>
+        </ul>
+      </article>
 
       <HomeFooter initialDuration={marriedDuration} />
     </main>

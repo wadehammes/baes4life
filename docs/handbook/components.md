@@ -18,7 +18,7 @@ Cursor **`enforce-scaffold`** blocks hand-created new component folders—use th
 
 ## Client vs server
 
-Home page sections are mostly client components (hooks, Swiper, intersection observer). Root **`layout.tsx`** stays a Server Component for metadata and fonts.
+Root **`/`** ([page.tsx](../../src/app/page.tsx)) is a Server Component; only [HomeFooter.client.tsx](../../src/app/HomeFooter.client.tsx) is client (live duration). **`/wedding`** section components are mostly client (hooks, Swiper). Root **`layout.tsx`** stays a Server Component for metadata and fonts.
 
 ## Links
 

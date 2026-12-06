@@ -2,17 +2,19 @@
 
 ## App Router
 
-- **Root layout** is a Server Component: exports `metadata`, loads fonts and global CSS.
-- **Home** is a Client Component (`"use client"` on [page.tsx](../../src/app/page.tsx)) because Hero/Gallery use hooks and Swiper.
+- **Root layout** ([layout.tsx](../../src/app/layout.tsx)) is a Server Component: `metadata`, Belanosima + Source Sans 3, global CSS.
+- **Root lander** ([page.tsx](../../src/app/page.tsx)) is a **Server Component** with page-level `metadata`. It applies **SN Pro** via `snPro.variable` / `snPro.className` and **Mrs Saint Delafield** on the headline `&`. Client island: [HomeFooter.client.tsx](../../src/app/HomeFooter.client.tsx) (`useEffect` + `setInterval` for married duration).
+- **Wedding weekend** ([wedding/page.tsx](../../src/app/wedding/page.tsx)) is a **Client Component** (`"use client"`) because Hero/Gallery use hooks, Swiper, and intersection observer.
 
 ## Metadata
 
-Use `export const metadata` in `layout.tsx` (not manual `<title>` in `<head>`).
+- Site defaults in root `layout.tsx`.
+- Route-specific titles (e.g. home) via `export const metadata` on [page.tsx](../../src/app/page.tsx) or [wedding/layout.tsx](../../src/app/wedding/layout.tsx)—not manual `<title>` in `<head>`.
 
 ## Styling
 
-- Section layout shared classes: [Layout.module.css](../../src/components/Layout/Layout.module.css).
-- Typography primitives: [Typography.component.tsx](../../src/components/Typography/Typography.component.tsx).
+- **Root lander**: Centered single column — names, links, flat sage field in [page.module.css](../../src/app/page.module.css). Not the wedding `--colors-*` tokens.
+- **Wedding sections**: Shared layout in [Layout.module.css](../../src/components/Layout/Layout.module.css); typography in [Typography.component.tsx](../../src/components/Typography/Typography.component.tsx).
 
 ## Redirects
 
