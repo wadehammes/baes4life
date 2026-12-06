@@ -25,5 +25,7 @@ export const getMarriedDuration = (now = Date.now()): MarriedDuration => {
 export const formatMarriedDurationShort = ({
   days,
   hours,
+  minutes,
   seconds,
-}: MarriedDuration) => `${days} days ${hours} hours ${seconds} seconds`;
+}: MarriedDuration) =>
+  `${days} days ${hours} hours ${minutes} minutes ${seconds} seconds`;
