@@ -1,0 +1,34 @@
+.content {
+  display: flex;
+  flex-flow: column nowrap;
+  min-height: 100vh;
+  width: 100%;
+}
+
+.section {
+  display: flex;
+  flex-flow: column nowrap;
+  justify-content: center;
+  gap: 2rem;
+  padding: 5rem 2rem;
+  overflow-x: hidden;
+  background-color: var(--colors-white);
+}
+
+@media (width >= 768px) {
+  .section {
+    padding: 4rem;
+  }
+}
+
+@media (width >= 1120px) {
+  .section {
+    padding: 4rem 8rem;
+  }
+}
+
+.contentContainer {
+  max-width: 84ch;
+  margin: 0 auto;
+  width: 100%;
+}

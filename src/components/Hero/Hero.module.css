@@ -1,0 +1,111 @@
+.hero {
+  background-color: var(--colors-true-black);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 100vh;
+  text-align: center;
+  overflow: hidden;
+  color: var(--color-text);
+  position: relative;
+}
+
+@media (height <= 520px) {
+  .hero {
+    min-height: 580px;
+  }
+}
+
+.borderCornerTopLeft,
+.borderCornerTopRight,
+.borderCornerBottomLeft,
+.borderCornerBottomRight {
+  position: absolute;
+  border-color: var(--colors-gold);
+  border-width: 5px;
+  width: 32px;
+  height: 32px;
+  z-index: 1;
+}
+
+.borderCornerTopLeft {
+  border-top-style: solid;
+  border-left-style: solid;
+  left: 2rem;
+  top: 2rem;
+}
+
+.borderCornerTopRight {
+  border-top-style: solid;
+  border-right-style: solid;
+  right: 2rem;
+  top: 2rem;
+}
+
+.borderCornerBottomLeft {
+  border-bottom-style: solid;
+  border-left-style: solid;
+  bottom: 2rem;
+  left: 2rem;
+}
+
+.borderCornerBottomRight {
+  border-bottom-style: solid;
+  border-right-style: solid;
+  bottom: 2rem;
+  right: 2rem;
+}
+
+.header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-flow: column wrap;
+  gap: 1rem;
+  position: relative;
+  z-index: 1;
+  margin: auto;
+}
+
+.pageArrow {
+  position: absolute;
+  z-index: 2;
+  bottom: 3rem;
+  cursor: pointer;
+  appearance: none;
+  border: 0;
+  padding: 0;
+  margin: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+}
+
+@media (width >= 768px) {
+  .pageArrow {
+    bottom: 6rem;
+  }
+}
+
+.buttonLink {
+  display: inline-block;
+  font-size: 1.25rem;
+  padding: 0.75em 2.25em 0.7em;
+  text-decoration: none;
+  border: 1px solid var(--colors-white);
+  color: var(--colors-white);
+  margin-top: 1.5rem;
+}
+
+.buttonLink:hover {
+  color: var(--colors-black);
+  background: var(--colors-white);
+}
+
+.heroImage {
+  object-fit: cover;
+  z-index: 0;
+  opacity: 0.5;
+  filter: grayscale(1);
+}

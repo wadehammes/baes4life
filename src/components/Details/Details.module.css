@@ -1,0 +1,29 @@
+.section {
+  background-size: 2em 2em;
+  background-color: var(--colors-forest);
+  opacity: 1;
+  color: var(--colors-white);
+  flex-flow: column nowrap;
+  align-items: flex-start;
+  gap: 4rem;
+}
+
+@media (width >= 768px) {
+  .section {
+    flex-flow: row nowrap;
+  }
+}
+
+.column {
+  flex: 1;
+  text-align: left;
+  width: 100%;
+}
+
+.column:last-child {
+  flex: 4;
+}
+
+.heading {
+  padding: 0;
+}

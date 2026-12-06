@@ -1,0 +1,80 @@
+@import url("./variables.css");
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+html,
+body {
+  margin: 0;
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-family-text);
+  font-weight: 400;
+  font-size: 16px;
+  transition: background 0.2s linear;
+}
+
+body {
+  line-height: 1;
+}
+
+img {
+  max-width: 100%;
+}
+
+a {
+  color: var(--color-text);
+  font-family: inherit;
+  text-decoration: underline;
+  font-weight: 400;
+}
+
+a:hover,
+a:focus {
+  background-color: var(--color-text);
+  text-decoration: none;
+  color: var(--color-bg);
+  cursor: pointer;
+}
+
+[hidden],
+.hidden {
+  display: none;
+}
+
+strong,
+b {
+  font-weight: 700;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-family-heading);
+}
+
+.wavy {
+  text-decoration: underline wavy var(--colors-forest);
+}
+
+.swiper,
+.swiper-wrapper {
+  max-width: 100%;
+}
+
+.detail-where img {
+  width: 100%;
+  border: 16px solid rgb(255 255 255 / 10%);
+}
+
+ul {
+  padding: 0 0 1.5em 2em;
+  line-height: 1.2;
+}

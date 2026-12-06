@@ -1,0 +1,34 @@
+---
+description: Mandatory handbook-first workflow before substantive repo work
+alwaysApply: true
+---
+
+# Handbook first (non-negotiable)
+
+`docs/handbook/` is the project source of truth. **`AGENTS.md`** aligns with it.
+
+## Before editing code
+
+On substantive work—and on small UI/CSS edits that touch conventions:
+
+1. **Read** `docs/handbook/README.md`.
+2. **Route** via `docs/handbook/llms.md` → read matching chapter(s) before the first code change.
+3. **Reuse documented patterns**; extend existing components and tokens.
+
+Exemption: prose-only typos with no behavior change.
+
+## During implementation
+
+- **Static copy** — Details/Our Story data files under `src/components/` ([static-content.md](docs/handbook/static-content.md)).
+- **Optional `className`** — `classNames(styles.block, className)` per [conventions.md](docs/handbook/conventions.md).
+- **CSS** — mobile-first `(width >= …)`; nest under block classes per Stylelint.
+- **New components** — `pnpm scaffold <Name>`; do not hand-create empty component folders.
+
+## Before finishing
+
+- Behavior or tooling changed → update matching **`docs/handbook/*.md`** in the same PR.
+- Run `pnpm lint:all` when you touched `src/`.
+
+## If unsure
+
+Search the handbook; do not guess conventions from chat memory.

@@ -1,30 +1,36 @@
-// jest.config.ts
 import type { Config } from "@jest/types";
-import nextJest from "next/jest";
+import nextJest from "next/jest.js";
 
-// Sync object
 const customJestConfig: Config.InitialOptions = {
-  verbose: true,
-  testPathIgnorePatterns: ["<rootDir>/.next/", "<rootDir>/node_modules/"],
+  moduleDirectories: ["node_modules", "<rootDir>"],
+  preset: "ts-jest",
   setupFiles: ["<rootDir>/.jest/setEnvVars.ts"],
   setupFilesAfterEnv: ["<rootDir>/.jest/setupTests.ts"],
-  moduleDirectories: ["node_modules", "<rootDir>"],
   testEnvironment: "jest-environment-jsdom",
-  transformIgnorePatterns: ["<rootDir>/node_modules/(?!isbot|jest-dom)"],
+  testPathIgnorePatterns: [
+    "<rootDir>/.next/",
+    "<rootDir>/node_modules/",
+    "<rootDir>/scripts/",
+  ],
+  transformIgnorePatterns: [
+    "<rootDir>/node_modules/(?!(isbot|jest-dom|swiper)/)",
+  ],
+  verbose: true,
 };
 
-// Providing the path to your Next.js app which will enable loading next.config.js and .env files
 const createJestConfig = nextJest({ dir: "./" })(customJestConfig);
 
-module.exports = async () => {
-  // Create Next.js jest configuration presets
+export default async () => {
   const jestConfig = await createJestConfig();
 
-  // Custom `moduleNameMapper` configuration
   const moduleNameMapper = {
     ...jestConfig.moduleNameMapper,
     "\\.(css|less|scss|sass)$": "identity-obj-proxy",
   };
 
-  return { ...jestConfig, moduleNameMapper, testTimeout: 20000 };
+  return {
+    ...jestConfig,
+    moduleNameMapper,
+    testTimeout: 20000,
+  };
 };

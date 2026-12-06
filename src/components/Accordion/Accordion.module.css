@@ -1,0 +1,91 @@
+.wrapper {
+  width: 100%;
+  border-bottom: 1px solid color-mix(in srgb, white 25%, transparent);
+  opacity: 0;
+  transform: translateY(24px);
+  transition:
+    transform 0.25s linear,
+    opacity 0.25s linear;
+}
+
+.wrapperVisible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.body {
+  color: currentcolor;
+  display: none;
+  padding: 0 0 2rem;
+  font-family: inherit;
+  font-size: 1.25rem;
+}
+
+.body p {
+  line-height: 1.5;
+  margin-bottom: 2rem;
+}
+
+.body p:last-child {
+  margin-bottom: 0;
+}
+
+@media (width >= 768px) {
+  .body {
+    font-size: 1.5rem;
+  }
+}
+
+.bodyVisible {
+  display: block;
+}
+
+.parentItem {
+  display: block;
+  text-align: left;
+  padding-right: 1.5em;
+  line-height: 1.1;
+}
+
+.toggleIcon {
+  flex: 1;
+  text-align: right;
+}
+
+.toggle {
+  display: flex;
+  flex-flow: row nowrap;
+  align-items: center;
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  appearance: none;
+  border: 0;
+  background: transparent;
+  padding: 1rem 0;
+  font-family: inherit;
+  font-size: 2rem;
+  color: currentcolor;
+}
+
+@media (width >= 768px) {
+  .toggle {
+    font-size: 2.5rem;
+  }
+}
+
+.toggle:focus {
+  outline: 0;
+}
+
+.toggle:hover {
+  cursor: pointer;
+}
+
+.toggle:hover .parentItem {
+  text-decoration: underline;
+}
+
+.wrapper:first-child .toggle {
+  padding-top: 0;
+}

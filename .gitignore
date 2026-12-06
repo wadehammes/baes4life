@@ -1,4 +1,12 @@
 # See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+.swc
+.cursor/*
+!.cursor/hooks.json
+!.cursor/hooks/
+!.cursor/rules/
+.cursor/mcp.json
+.cursor/*.log
+.cursor/settings.local.json
 
 # dependencies
 /node_modules
@@ -11,6 +19,9 @@
 # next.js
 /.next/
 /out/
+
+# TS
+tsconfig.tsbuildinfo
 
 # production
 /build
@@ -29,3 +40,10 @@ yarn-error.log*
 .env.development.local
 .env.test.local
 .env.production.local
+.vercel
+.env*.local
+
+public/generated-sitemap-*.xml
+.env*
+
+next-env.d.ts

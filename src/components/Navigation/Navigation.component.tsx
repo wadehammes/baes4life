@@ -1,40 +1,27 @@
-import { styled } from "styled-components";
-
-const StyledNavList = styled.ul`
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 1.75rem;
-  list-style: none;
-  padding: 0;
-  margin: 0;
-  width: 100%;
-  position: absolute;
-  top: 4rem;
-  z-index: 1;
-`;
-
-const StyledNavLink = styled.a`
-  text-transform: uppercase;
-  letter-spacing: 0.2rem;
-  font-size: 0.9rem;
-  text-decoration: none;
-`;
+import Link from "next/link";
+import styles from "./Navigation.module.css";
 
 export const Navigation = () => {
   return (
-    <StyledNavList>
+    <ul className={styles.list}>
       <li>
-        <StyledNavLink href="#details">Details</StyledNavLink>
+        <Link className={styles.link} href="/wedding#details">
+          Details
+        </Link>
       </li>
       <li>
-        <StyledNavLink href="#registry">Registry</StyledNavLink>
+        <Link className={styles.link} href="/wedding#registry">
+          Registry
+        </Link>
       </li>
       <li>
-        <StyledNavLink href="https://www.zola.com/wedding/jenandwade/rsvp">
+        <a
+          className={styles.link}
+          href="https://www.zola.com/wedding/jenandwade/rsvp"
+        >
           RSVP ↗
-        </StyledNavLink>
+        </a>
       </li>
-    </StyledNavList>
+    </ul>
   );
 };
