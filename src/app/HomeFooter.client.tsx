@@ -26,8 +26,12 @@ export const HomeFooter = ({ initialDuration }: HomeFooterProps) => {
 
   return (
     <footer className={styles.footer}>
-      <p className={styles.footerText} suppressHydrationWarning>
-        happily married {formatMarriedDurationShort(duration)}
+      <p
+        className={styles.footerText}
+        aria-live="polite"
+        suppressHydrationWarning
+      >
+        Happily married for {formatMarriedDurationShort(duration)}
       </p>
     </footer>
   );
