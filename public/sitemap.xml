@@ -1,3 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"></urlset>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://wadehammes.com/</loc>
+    <lastmod>2026-12-06T02:08:35.578Z</lastmod>
+  </url>
+  <url>
+    <loc>https://wadehammes.com/_global-error</loc>
+    <lastmod>2026-12-06T02:08:35.578Z</lastmod>
+  </url>
+  <url>
+    <loc>https://wadehammes.com/_not-found</loc>
+    <lastmod>2026-12-06T02:08:35.578Z</lastmod>
+  </url>
+  <url>
+    <loc>https://wadehammes.com/wedding</loc>
+    <lastmod>2026-12-06T02:08:35.578Z</lastmod>
+  </url></urlset>

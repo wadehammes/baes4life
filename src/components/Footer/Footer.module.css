@@ -1,0 +1,11 @@
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-flow: column nowrap;
+  gap: 3rem;
+  background: var(--colors-white);
+  color: var(--colors-black);
+  text-align: center;
+  padding: 1rem 2rem 6rem;
+}

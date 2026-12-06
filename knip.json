@@ -1,0 +1,26 @@
+{
+  "$schema": "./node_modules/knip/schema.json",
+  "entry": [
+    "jest.config.ts",
+    ".jest/**/*.ts",
+    "test-utils.tsx",
+    "src/tests/utils/handbookTestRules.spec.ts"
+  ],
+  "ignoreDependencies": [
+    "@faker-js/faker",
+    "@testing-library/react",
+    "stylelint-config-recommended"
+  ],
+  "ignore": ["scripts/**", ".cursor/hooks/*.mjs"],
+  "ignoreIssues": {
+    "test-utils.tsx": ["files"],
+    "src/tests/factories/BaseFactory.ts": ["files"]
+  },
+  "rules": {
+    "duplicates": "off"
+  },
+  "ignoreBinaries": ["make"],
+  "workspaces": {
+    ".": {}
+  }
+}

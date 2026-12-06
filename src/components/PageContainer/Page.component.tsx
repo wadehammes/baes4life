@@ -1,8 +1,8 @@
 "use client";
 
-import { PropsWithChildrenOnly } from "src/@types/react";
-import { Content } from "src/components/Layout";
+import type { PropsWithChildrenOnly } from "src/@types/react";
+import layout from "src/components/Layout/Layout.module.css";
 
 export const PageContainer = ({ children }: PropsWithChildrenOnly) => (
-  <Content>{children}</Content>
+  <div className={layout.content}>{children}</div>
 );

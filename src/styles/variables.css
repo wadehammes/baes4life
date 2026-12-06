@@ -1,0 +1,30 @@
+:root {
+  --font-family-heading: "Belanosima", serif;
+  --font-family-text: "Source Sans 3", sans-serif;
+  --colors-gray: #7e888c;
+  --colors-black: #393d3f;
+  --colors-white: #fff;
+  --colors-silver: #c6c5b9;
+  --colors-forest: #25523b;
+  --colors-gold: #b8870f;
+  --colors-true-black: #000;
+  --colors-alpha-black: rgb(0 0 0 / 25%);
+  --sizing-mobile-padding: 2em;
+  --sizing-desktop-padding: 5em;
+  --color-text: var(--colors-white);
+  --color-bg: var(--colors-black);
+  --breakpoint-tablet: 768px;
+  --breakpoint-laptop: 1120px;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    --color-text: var(--colors-black);
+    --color-bg: var(--colors-white);
+  }
+}
+
+[data-theme="light"] {
+  --color-text: var(--colors-black);
+  --color-bg: var(--colors-white);
+}

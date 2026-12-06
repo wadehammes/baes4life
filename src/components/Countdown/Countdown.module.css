@@ -1,0 +1,54 @@
+@keyframes rotate {
+  from {
+    transform: rotate(0);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes bounce {
+  0% {
+    transform: translateY(-3px);
+  }
+
+  50% {
+    transform: translateY(3px);
+  }
+
+  100% {
+    transform: translateY(-3px);
+  }
+}
+
+.countdown {
+  display: flex;
+  justify-content: center;
+  font-size: 1rem;
+  font-family: var(--font-family-text);
+  font-variant-numeric: tabular-nums;
+  text-transform: uppercase;
+  position: relative;
+  transition: transform 0.1s linear;
+  border: 0;
+  padding: 0;
+  background: transparent;
+}
+
+.countdown:active {
+  transform: scale(0.95);
+}
+
+.ring {
+  position: absolute;
+  top: -28px;
+  animation: rotate 15s linear infinite;
+  background: none;
+  display: block;
+  overflow: visible;
+}
+
+.animate img {
+  animation: bounce 1.5s linear infinite;
+}

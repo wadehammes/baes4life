@@ -1,0 +1,68 @@
+.h1 {
+  font-size: 3.75rem;
+  font-weight: 600;
+  line-height: 1;
+}
+
+@media (width >= 768px) {
+  .h1 {
+    font-size: 7rem;
+  }
+}
+
+.h2 {
+  font-size: 2.5rem;
+  font-weight: 400;
+  line-height: 1.25;
+  padding-bottom: 0;
+}
+
+.h2 span {
+  font-size: 0.9rem;
+  font-weight: 400;
+  color: var(--colors-gold);
+}
+
+@media (width >= 768px) {
+  .h2 {
+    font-size: 4rem;
+  }
+}
+
+.heroSubText {
+  font-weight: 400;
+  line-height: 1.5;
+  font-size: 1.25rem;
+  letter-spacing: 0.15rem;
+}
+
+@media (width >= 768px) {
+  .heroSubText {
+    font-size: 1.5rem;
+  }
+}
+
+.paragraph {
+  font-family: var(--font-family-text);
+  line-height: 1.5;
+  padding-bottom: 1.5rem;
+  font-size: 1.15rem;
+  letter-spacing: 0.05em;
+}
+
+.paragraph:empty {
+  display: none;
+  padding: 0;
+}
+
+.buttonLink {
+  border: 2px solid var(--colors-white);
+  padding: 1.25rem 1.75rem;
+  color: var(--colors-white);
+  text-decoration: none;
+}
+
+.buttonLink:hover {
+  background-color: var(--colors-white);
+  color: var(--colors-black);
+}

@@ -1,0 +1,131 @@
+{
+  "version": 1,
+  "hooks": {
+    "sessionStart": [
+      {
+        "command": ".cursor/hooks/session-handbook-routing.sh",
+        "timeout": 10
+      }
+    ],
+    "beforeShellExecution": [
+      {
+        "command": ".cursor/hooks/block-co-authored-by-commit.sh",
+        "matcher": "git commit",
+        "timeout": 5,
+        "failClosed": true
+      },
+      {
+        "command": ".cursor/hooks/block-destructive-git.sh",
+        "matcher": "git push|git reset|git clean",
+        "timeout": 5,
+        "failClosed": true
+      }
+    ],
+    "preToolUse": [
+      {
+        "command": ".cursor/hooks/handbook-pre-edit-reminder.sh",
+        "matcher": "Write|StrReplace",
+        "timeout": 10
+      },
+      {
+        "command": ".cursor/hooks/block-added-comments.sh",
+        "matcher": "Write|StrReplace",
+        "timeout": 10
+      },
+      {
+        "command": ".cursor/hooks/lint-handbook-edit.mjs before",
+        "matcher": "Write|StrReplace",
+        "timeout": 60
+      },
+      {
+        "command": ".cursor/hooks/block-toplevel-media.sh",
+        "matcher": "Write|StrReplace",
+        "timeout": 10
+      },
+      {
+        "command": ".cursor/hooks/block-custom-media.sh",
+        "matcher": "Write|StrReplace",
+        "timeout": 10
+      },
+      {
+        "command": ".cursor/hooks/block-margin-top.sh",
+        "matcher": "Write|StrReplace",
+        "timeout": 10
+      },
+      {
+        "command": ".cursor/hooks/block-placeholder-names.sh",
+        "matcher": "Write|StrReplace",
+        "timeout": 10
+      },
+      {
+        "command": ".cursor/hooks/enforce-scaffold.sh",
+        "matcher": "Write",
+        "timeout": 10
+      },
+      {
+        "command": ".cursor/hooks/enforce-component-template.sh",
+        "matcher": "Write",
+        "timeout": 10
+      },
+      {
+        "command": ".cursor/hooks/block-barrel-files.sh",
+        "matcher": "Write",
+        "timeout": 10
+      },
+      {
+        "command": ".cursor/hooks/block-generated-types.sh",
+        "matcher": "Write|StrReplace",
+        "timeout": 10
+      },
+      {
+        "command": ".cursor/hooks/enforce-factory-location.sh",
+        "matcher": "Write",
+        "timeout": 10
+      }
+    ],
+    "postToolUse": [
+      {
+        "command": ".cursor/hooks/format-biome.mjs edit",
+        "matcher": "Write|StrReplace",
+        "timeout": 60
+      },
+      {
+        "command": ".cursor/hooks/lint-handbook-edit.mjs after",
+        "matcher": "Write|StrReplace",
+        "timeout": 60
+      },
+      {
+        "command": ".cursor/hooks/check-css-nesting.sh",
+        "matcher": "Write|StrReplace",
+        "timeout": 10
+      },
+      {
+        "command": ".cursor/hooks/handbook-sync-nudge.sh",
+        "matcher": "Write|StrReplace",
+        "timeout": 10
+      }
+    ],
+    "stop": [
+      {
+        "command": ".cursor/hooks/format-biome.mjs stop",
+        "timeout": 120,
+        "loop_limit": 1
+      },
+      {
+        "command": ".cursor/hooks/handbook-drift-check.mjs",
+        "timeout": 15,
+        "loop_limit": 1
+      },
+      {
+        "command": ".cursor/hooks/handbook-test-drift-check.sh",
+        "timeout": 30,
+        "loop_limit": 1
+      },
+      {
+        "command": ".cursor/hooks/lint-all-check.sh",
+        "timeout": 180,
+        "loop_limit": 1
+      }
+    ]
+  }
+}
